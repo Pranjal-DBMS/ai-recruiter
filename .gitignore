@@ -1,0 +1,28 @@
+# Data (large, regeneratable from the hackathon bundle — do NOT commit
+# candidates.jsonl itself if it's redistributable-restricted; check bundle
+# terms. Enriched artifacts derived from it are also excluded by default.)
+data/candidates.jsonl
+data/candidates.jsonl.gz
+data/candidates_enriched.parquet
+data/candidates_enriched.pkl
+
+# Precomputed model artifacts — large, but per submission_spec.docx §10.3
+# these SHOULD be committed (or reproducibly generatable via precompute.py)
+# so Stage 3 reproduction doesn't require re-downloading/re-embedding.
+# Uncomment the lines below only if you are shipping precompute.py output
+# via a release/LFS asset instead of committing directly.
+# models/candidate_embeddings.npy
+# models/jd_embedding.npy
+# models/faiss_index.bin
+# models/sentence_transformer_cache/
+
+outputs/*.csv
+!outputs/.gitkeep
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+*.egg-info/
