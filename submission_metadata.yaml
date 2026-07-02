@@ -4,32 +4,36 @@
 # FIELDS MARKED <<FILL ME>> must be edited before you submit — they are
 # team/account-specific and cannot be filled in for you.
 
-team_name: "<<FILL ME>>"
+team_name: "<<HackAI>>"
 
 primary_contact:
-  name: "<<FILL ME>>"
-  email: "<<FILL ME>>"
-  phone: "<<FILL ME>>"
+  - name: "Tejas Raut"
+    email: "tejasviraut328@gmail.com"
+    Phone: "9307240554"
 
 team_members:
-  - name: "<<FILL ME>>"
-    email: "<<FILL ME>>"
+  - name: "Tejas Raut"
+    email: "tejasviraut328@gmail.com"
     role: "ML Engineer"
 
-github_repo: "https://github.com/<<FILL ME>>/ai-recruiter"
+  - name: "Pranjal Mishra"
+    email: "pranjalmishra0808@gmail.com"
+    role: "ML Engineer"
+
+github_repo: "https://github.com/Pranjal-DBMS/ai-recruiter.git"
 sandbox_link: "https://colab.research.google.com/drive/1AdmTk2y-1YwEV5ZvNLfV0HPyTfJUfUhu?usp=sharing"
 reproduce_command: "python rank.py --candidates ./data/candidates.jsonl --out ./outputs/submission.csv"
 
 compute:
-  platform: "<<FILL ME e.g. 'Dell XPS, Windows 11'>>"
+  platform: "Windows 11 "
   cpu_cores: 8
   ram_gb: 16
-  python_version: "<<FILL ME — run: python --version>>"
+  python_version: "3.10.0 "
   os: "Windows 11"
   uses_gpu_for_inference: false
   has_network_during_ranking: false
   pre_computation_required: true
-  pre_computation_time_minutes: 30   # adjust to your measured precompute.py runtime
+  pre_computation_time_minutes: 1 hour   # adjust to your measured precompute.py runtime
 
 ai_tools_used:
   - "Claude"
